@@ -1,0 +1,21 @@
+{
+  "repo": "wise-disk-cleaner-windows-guide-setup",
+  "product": "Wise Disk Cleaner Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "wise-disk-cleaner",
+    "wise-disk-cleaner-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Wise Disk Cleaner Windows Guide Setup"
+}
